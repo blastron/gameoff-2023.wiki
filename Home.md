@@ -10,4 +10,4 @@ These functions are only available in dialogue mode.
 * `right_character("sage", "angry")` - Shows the given character's sprite with the given expression on the right side of the screen.
 
 ## Utility
-* `clear_screen()` - **Clears the screen of all active text.** Does not change other state, such as the active speaker.
+* `clear_screen()` - **Clears the screen of text.** Does not change other state, such as the active speaker.
